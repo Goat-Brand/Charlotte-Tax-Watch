@@ -1,0 +1,1 @@
+Open index.html locally or deploy all files together. Historical estimates use straight-line interpolation; see methodology on site.
